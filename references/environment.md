@@ -1,0 +1,45 @@
+# wf-normal 环境清单
+
+> 由 wf-maker 生成，请勿手改；要改就改 `sources.json` 后重跑 `wf.py env`。
+
+更新时间：2026-12-22
+
+## 开工前自检
+
+第一次用，先跑一次全量探测；以后不用每次扫，真正用到时再按需补：
+
+- 首次使用：`py -3 scripts/check_deps.py --bootstrap`；缺的会提醒，确认后安装（要直接自动装加 `--yes`）。
+- 后续使用：不主动全量检查；某个步骤真正用到某依赖却发现没有时，跑 `py -3 scripts/check_deps.py --need 依赖名`。
+- 只有 wf-maker 时，把上面的 `check_deps.py` 换成 `wf.py deps <工作流>`。
+- 分享给其他人前跑一次 `deps --portable`，确保没有「来源缺失」。
+
+## 技能依赖
+
+| 技能 | 版本 | 关系 | 来源 | 安装方式 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| wf-agent-team | — / 本机 0.0.5 | 引用 | GitHub hayou2002/wf-agent-team | npx --yes skills add hayou2002/wf-agent-team | 第 6 阶段：多个独立工作单元需要并行协作时 |
+| wf-design | — / 本机 0.2.14 | 引用 | GitHub hayou2002/wf-design | npx --yes skills add hayou2002/wf-design | 第 6 阶段：产品、界面、视觉、交互、图表和动效 |
+| wf-github-ops | — / 本机 0.0.4 | 引用 | GitHub hayou2002/wf-github-ops | npx --yes skills add hayou2002/wf-github-ops | 第 6 阶段：Git、GitHub、分支、PR 和 Release |
+| wf-office | — / 本机 0.0.5 | 引用 | GitHub hayou2002/wf-office | npx --yes skills add hayou2002/wf-office | 第 6 阶段：报告、文章、知识库、办公文件和演示文稿 |
+| wf-study | — / 本机 0.0.5 | 引用 | 私有依赖（不分发） | 私有依赖，不随工作流分发 | 第 6 阶段：学习、备考、解题和掌握判断 |
+| wf-vibecode | — / 本机 0.0.13 | 引用 | GitHub hayou2002/wf-vibecode | npx --yes skills add hayou2002/wf-vibecode | 第 6 阶段：软件开发、项目接手、写代码、修故障、打包维护 |
+
+## 自定义配置
+
+第一次用到下面这些技能或工作流时,先问用户一次,再把结果记到对应位置;不改技能文件,不记密钥值。
+
+- 暂无登记。需要用户本人配置时,用 `wf.py config <工作流> --needs "要定什么" --where "记在哪"`(工作流级)或 `wf.py link ... --config ...`(技能级)登记。
+
+## 凭据与配置
+
+本清单不记录任何密钥值。需要你自行准备的项目：
+
+- 暂无登记；如果用到了需要密钥的步骤，用 `wf.py link <工作流> <技能> --credentials "需要什么、放在哪"` 补上。
+
+## 恢复步骤
+
+1. 先跑自检：`py -3 scripts/check_deps.py`（若存在）或 `wf.py deps <工作流>`。
+2. 缺的按上表安装；可自动补装的用 `wf.py deps <工作流> --fix`，逐项确认后执行。
+3. 用 `wf.py check <工作流>` 核对每个技能的版本是否和登记时一致。
+4. 按「自定义配置」逐项确认；待配置的先问用户，不要替用户选。
+5. 凭据按「凭据与配置」一节自行准备，不要写进本目录。

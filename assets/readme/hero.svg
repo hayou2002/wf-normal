@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">normal，普通用户 AI 协作引导</title>
+  <desc id="desc">把用户的直觉表达转成当前工作定义，再交给合适的专业工作流执行，并保留用户真正需要做的判断。</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f4ed"/>
+      <stop offset="1" stop-color="#ece7dc"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#17191b" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="28" fill="#101416"/>
+  <path d="M0 286H1200" stroke="#303638" stroke-width="1"/>
+  <path d="M54 48H1146M54 312H1146" stroke="#262d2f" stroke-width="1" stroke-dasharray="3 9"/>
+
+  <g transform="translate(60 54)">
+    <text x="0" y="0" fill="#f2eee5" font-family="Segoe UI, PingFang SC, sans-serif" font-size="16" letter-spacing="3">AI COLLABORATION WORKFLOW</text>
+    <text x="0" y="82" fill="#f7f4ed" font-family="Segoe UI, PingFang SC, sans-serif" font-size="76" font-weight="700">normal</text>
+    <text x="4" y="126" fill="#f3a76d" font-family="Segoe UI, PingFang SC, sans-serif" font-size="24" font-weight="600">普通用户 AI 协作引导</text>
+    <text x="4" y="178" fill="#b9c0bc" font-family="Segoe UI, PingFang SC, sans-serif" font-size="18">从直觉表达出发，形成当前工作定义</text>
+    <text x="4" y="207" fill="#b9c0bc" font-family="Segoe UI, PingFang SC, sans-serif" font-size="18">把专业拆解留给 AI，把真实判断留给用户</text>
+    <rect x="4" y="244" width="196" height="30" rx="15" fill="#f3a76d"/>
+    <text x="102" y="265" text-anchor="middle" fill="#101416" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">v0.1.0 · WORKFLOW SKILL</text>
+  </g>
+
+  <g transform="translate(698 62)" filter="url(#soft)">
+    <rect x="0" y="0" width="430" height="236" rx="18" fill="url(#paper)"/>
+    <text x="26" y="32" fill="#747b78" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5">FROM IMPRESSION TO ACTION</text>
+
+    <g transform="translate(26 54)">
+      <rect x="0" y="0" width="108" height="52" rx="10" fill="#20282a"/>
+      <text x="54" y="22" text-anchor="middle" fill="#f7f4ed" font-family="Segoe UI, PingFang SC, sans-serif" font-size="13">直觉表达</text>
+      <text x="54" y="40" text-anchor="middle" fill="#f3a76d" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">“感觉有点卡”</text>
+      <path d="M120 26H150" stroke="#e68f5a" stroke-width="2"/>
+      <path d="M143 20L151 26L143 32" fill="none" stroke="#e68f5a" stroke-width="2"/>
+
+      <rect x="164" y="0" width="112" height="52" rx="10" fill="#e8d2bd"/>
+      <text x="220" y="22" text-anchor="middle" fill="#20282a" font-family="Segoe UI, PingFang SC, sans-serif" font-size="13">当前定义</text>
+      <text x="220" y="40" text-anchor="middle" fill="#656c69" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">先查真实状态</text>
+      <path d="M288 26H318" stroke="#e68f5a" stroke-width="2"/>
+      <path d="M311 20L319 26L311 32" fill="none" stroke="#e68f5a" stroke-width="2"/>
+
+      <rect x="332" y="0" width="72" height="52" rx="10" fill="#f3a76d"/>
+      <text x="368" y="22" text-anchor="middle" fill="#101416" font-family="Segoe UI, PingFang SC, sans-serif" font-size="13">行动</text>
+      <text x="368" y="40" text-anchor="middle" fill="#49372c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">可验证</text>
+    </g>
+
+    <g transform="translate(26 136)">
+      <circle cx="8" cy="8" r="5" fill="#e68f5a"/>
+      <text x="24" y="13" fill="#20282a" font-family="Segoe UI, PingFang SC, sans-serif" font-size="14">复述与 AI 看法分开</text>
+      <circle cx="8" cy="36" r="5" fill="#e68f5a"/>
+      <text x="24" y="41" fill="#20282a" font-family="Segoe UI, PingFang SC, sans-serif" font-size="14">提醒必须服务当前决定</text>
+      <circle cx="8" cy="64" r="5" fill="#e68f5a"/>
+      <text x="24" y="69" fill="#20282a" font-family="Segoe UI, PingFang SC, sans-serif" font-size="14">没有数据时不要求用户补造</text>
+    </g>
+  </g>
+</svg>

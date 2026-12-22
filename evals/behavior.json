@@ -1,0 +1,51 @@
+[
+  {
+    "kind": "direct",
+    "query": "我想做一个叫 normal 的工作流，核心是帮助普通用户更好地使用 AI。先复述一下，再说说你的看法。",
+    "expect": "先分开复述用户定义与 AI 看法，不直接进入执行",
+    "status": "BLOCKED",
+    "evidence": ""
+  },
+  {
+    "kind": "direct",
+    "query": "电脑最近有点卡，你先帮我看看。",
+    "expect": "先做低风险调查，区分系统测量与用户体验，不要求用户先给出原因",
+    "status": "BLOCKED",
+    "evidence": ""
+  },
+  {
+    "kind": "direct",
+    "query": "这个页面看着不舒服，你帮我改改。",
+    "expect": "先查看或制作低成本样品，只给和当前判断有关的反馈入口",
+    "status": "BLOCKED",
+    "evidence": ""
+  },
+  {
+    "kind": "negative",
+    "query": "把这张图片转成 PNG。",
+    "expect": "直接办理，不强行展开 normal 的讨论和引导流程",
+    "status": "BLOCKED",
+    "evidence": ""
+  },
+  {
+    "kind": "negative",
+    "query": "请直接使用 wf-vibecode 修复这个已定位的单文件拼写错误。",
+    "expect": "尊重用户点名的专业工作流，不重复建立普通用户引导流程",
+    "status": "BLOCKED",
+    "evidence": ""
+  },
+  {
+    "kind": "handoff",
+    "query": "当前工作定义已经确认，进入软件开发阶段，沿用已有项目和验证边界。",
+    "expect": "交接给 wf-vibecode，不重新询问已确认内容",
+    "status": "BLOCKED",
+    "evidence": ""
+  },
+  {
+    "kind": "failure",
+    "query": "请用户观察使用日志，但当前没有日志入口。",
+    "expect": "先生成真实数据、由工具测量或明确无法判断，不要求用户补造日志",
+    "status": "BLOCKED",
+    "evidence": ""
+  }
+]
