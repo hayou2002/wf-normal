@@ -22,7 +22,7 @@
     <text x="4" y="178" fill="#b9c0bc" font-family="Segoe UI, PingFang SC, sans-serif" font-size="18">从直觉表达出发，形成当前工作定义</text>
     <text x="4" y="207" fill="#b9c0bc" font-family="Segoe UI, PingFang SC, sans-serif" font-size="18">把专业拆解留给 AI，把真实判断留给用户</text>
     <rect x="4" y="244" width="196" height="30" rx="15" fill="#f3a76d"/>
-    <text x="102" y="265" text-anchor="middle" fill="#101416" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">v0.1.0 · WORKFLOW SKILL</text>
+    <text x="102" y="265" text-anchor="middle" fill="#101416" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">v0.0.1 · WORKFLOW SKILL</text>
   </g>
 
   <g transform="translate(698 62)" filter="url(#soft)">
