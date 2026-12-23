@@ -2,12 +2,12 @@
   "workflow": "wf-normal",
   "title": "普通用户 AI 协作引导",
   "route": "普通用户引导、AI 协作、模糊需求、共同讨论、渐进式规划",
-  "status": "draft",
+  "status": "active",
   "created": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "schema": 2,
-  "maker": "",
-  "reviewed": "",
+  "maker": "0.0.1",
+  "reviewed": "2026-12-23",
   "system": [],
   "sources": [
     {
@@ -198,5 +198,12 @@
       }
     }
   ],
-  "env_digest": "29fe623285928c6c3c09502e251776905cec73d79a99f6a090980e6a22c026dd"
+  "env_digest": "29fe623285928c6c3c09502e251776905cec73d79a99f6a090980e6a22c026dd",
+  "history": [
+    {
+      "date": "2026-12-23",
+      "version": "0.0.2",
+      "reason": "保持一条连续主流程，明确低风险任务的短路径，并把复述、讨论和用户判断限定为按需阶段"
+    }
+  ]
 }
