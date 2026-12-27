@@ -4,7 +4,7 @@
   "route": "普通用户引导、AI 协作、模糊需求、共同讨论、渐进式规划",
   "status": "active",
   "created": "2026-12-22",
-  "updated": "2026-12-23",
+  "updated": "2026-12-27",
   "schema": 2,
   "maker": "0.0.1",
   "reviewed": "2026-12-23",
@@ -40,6 +40,17 @@
         "references/roles.md": "sha256:9cced4c596782ae961d050e6d194678ac127906ffefb9900e963c73300c6c0e9",
         "references/setup.md": "sha256:2d8828a61587fadf4bbb8f86906764ba3a54148a1eb9ffc1d0c86e7857b4e66a",
         "SKILL.md": "sha256:06ef8ebcc913f027c70ef9dbbe715ef893beeb1758bea63056fbda419a3b65a6"
+      },
+      "observed": {
+        "installed": "0.0.10",
+        "installed_at": "2026-12-26",
+        "upstream": "1bd989389095d98ad8bcbb4b63847f8020453d8f",
+        "checked_at": "2026-12-26",
+        "origin": [
+          "commit",
+          "hayou2002/wf-agent-team",
+          ""
+        ]
       }
     },
     {
@@ -57,7 +68,18 @@
       "recorded": "2026-12-22",
       "uses": "第 6 阶段：产品、界面、视觉、交互、图表和动效",
       "digest": "sha256:a44588dcfd3477fe68d0a5568755db1589aaf793076ab78213ec73866776cba5",
-      "file_count": 3655
+      "file_count": 3655,
+      "observed": {
+        "installed": "0.2.16",
+        "installed_at": "2026-12-26",
+        "upstream": "11960044227d1d6a539e3bfbf8a23f3647794a95",
+        "checked_at": "2026-12-26",
+        "origin": [
+          "commit",
+          "hayou2002/wf-design",
+          ""
+        ]
+      }
     },
     {
       "name": "wf-github-ops",
@@ -93,6 +115,17 @@
         "SKILL.md": "sha256:88ff7ff6f14dce9900789d7ad080235133f367393dcdef568992859b69de4af5",
         "tests/test_release_check.py": "sha256:f7c747aa309a6117413087baec9cc13f1ec115001df26cddde36411490a109e1",
         "tests/test_repo_scan.py": "sha256:f3eea3712558da146ab51ad8bc2b5527aa640acae87e2145e3d059e18631a7cf"
+      },
+      "observed": {
+        "installed": "0.0.5",
+        "installed_at": "2026-12-26",
+        "upstream": "0d0460e4f6a4c4bbc4158741d598621a6294b481",
+        "checked_at": "2026-12-26",
+        "origin": [
+          "commit",
+          "hayou2002/wf-github-ops",
+          ""
+        ]
       }
     },
     {
@@ -136,6 +169,17 @@
         "SKILL.md": "sha256:b24b778586923e7a4d284edab00d91fdbd14f5ee0ac68b04989b4da895727ff8",
         "tests/test_chart_workflow.py": "sha256:a0234b944c9277348cb802ae47641f2eea2c2f5964c1e62190c79ced1fdfc84a",
         "tests/test_ppt_workflow.py": "sha256:b9aa24871463789bab009981af35389f75c09557471ddc5381190a0fdb099031"
+      },
+      "observed": {
+        "installed": "0.0.6",
+        "installed_at": "2026-12-26",
+        "upstream": "6a214802f5a05b8bc9c4ae50af23034fe6cace54",
+        "checked_at": "2026-12-26",
+        "origin": [
+          "commit",
+          "hayou2002/wf-office",
+          ""
+        ]
       }
     },
     {
@@ -151,7 +195,12 @@
       "recorded": "2026-12-22",
       "uses": "第 6 阶段：学习、备考、解题和掌握判断",
       "digest": "sha256:4c7d7dd215b4d64c4f7e629f3546faad24888d6c616705865af192e85cff1976",
-      "file_count": 284
+      "file_count": 284,
+      "observed": {
+        "installed": "0.0.5",
+        "installed_at": "2026-12-26",
+        "origin": []
+      }
     },
     {
       "name": "wf-vibecode",
@@ -195,15 +244,36 @@
         "scripts/run_checks.py": "sha256:f9f43d84ca1c8ecc09265f352409a28a0286517c4988aa96b1202b63a881aae4",
         "SKILL.md": "sha256:755ab2173d1b53748b9945e431cb6b780b19c971ce148fff655c168c62f796fd",
         "tests/test_project.py": "sha256:93a472148a0a962e14cb9f74b6a79fd7be6429e3762f6c7d626fe11764e9026d"
+      },
+      "observed": {
+        "installed": "0.0.18",
+        "installed_at": "2026-12-26",
+        "upstream": "2e67f6bf6d172fb176b0197311de5719f3020f23",
+        "checked_at": "2026-12-26",
+        "origin": [
+          "commit",
+          "hayou2002/wf-vibecode",
+          ""
+        ]
       }
     }
   ],
-  "env_digest": "29fe623285928c6c3c09502e251776905cec73d79a99f6a090980e6a22c026dd",
+  "env_digest": "5d528a40c45ef7acb4dec27d6909a809763c43e0b23d6d939c096ef69c2c6c40",
   "history": [
     {
       "date": "2026-12-23",
       "version": "0.0.2",
       "reason": "保持一条连续主流程，明确低风险任务的短路径，并把复述、讨论和用户判断限定为按需阶段"
+    },
+    {
+      "date": "2026-12-26",
+      "version": "0.0.3",
+      "reason": "加入创建期与运行期参考设计，补充参考驱动协作与领域化降级规则"
+    },
+    {
+      "date": "2026-12-27",
+      "version": "0.0.4",
+      "reason": "整合共享主路由与专业边界，补充回归证据"
     }
   ]
 }
