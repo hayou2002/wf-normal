@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="normal，普通用户 AI 协作引导。把直觉表达转成当前工作定义，再交给合适的专业工作流执行。">
+  <img src="./assets/readme/hero.webp" width="100%" alt="wf-normal：小猫向导和小黄鸭一起展开地图。说说你的想法，一起找出第一步。">
 </p>
 
 # normal
